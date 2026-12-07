@@ -69,7 +69,6 @@
 
 ## Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/dasari-vamsi-krishna-364434303/)
 - [GitHub](https://github.com/Vamsi4527-dev)
 - **Email:** vamsikrishnadasari1234@gmail.com
 
