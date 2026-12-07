@@ -33,12 +33,6 @@
 - Integrated REST APIs with Flask and MySQL for real-time data communication, improving responsiveness by 30%.
 - Optimized CSS architecture and eliminated render-blocking scripts, enhancing page load speed and cross-browser compatibility.
 
-### APSCHE – Google for Developers Virtual Internship
-**Generative AI Intern | August 2026**
-- Completed a 120-hour Google Cloud Generative AI internship covering Large Language Models and prompt engineering.
-- Built Generative AI solutions using Google Cloud Platform, applying Natural Language Processing concepts.
-- Gained hands-on experience in AI model deployment and cloud computing, organized by SmartBridge in collaboration with APSCHE.
-
 ---
 
 ## Projects Showcase
@@ -71,33 +65,15 @@
 
 ---
 
-## Education
 
-**B.Tech – Computer Science and Engineering (Artificial Intelligence & Data Science)**  
-Vishnu Institute of Technology, Bhimavaram  
-2023 – 2027 | CGPA: 8.25/10
-
-**Intermediate – MPC (Mathematics, Physics, Chemistry)**  
-Bhashyam Junior College, Rajahmundry  
-2021 – 2023 | Percentage: 77.6%
-
----
-
-## Certifications
-
-- **Deloitte** – Technology Job Simulation (Forage) | August 2026
-- **Tata Consultancy Services** – Data Visualization Job Simulation (Forage) | September 2024
-- **CodeAlpha** – Frontend Development Internship | July 2025
-
----
 
 ## Connect With Me
 
-- [LinkedIn](YOUR_LINKEDIN_PROFILE_URL)
+- [LinkedIn](https://www.linkedin.com/in/dasari-vamsi-krishna-364434303/)
 - [GitHub](https://github.com/Vamsi4527-dev)
 - **Email:** vamsikrishnadasari1234@gmail.com
 
-<a href="YOUR_LINKEDIN_PROFILE_URL">
+<a href="https://www.linkedin.com/in/dasari-vamsi-krishna-364434303/">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
 </a>
 
