@@ -33,12 +33,6 @@
 - Integrated REST APIs with Flask and MySQL for real-time data communication, improving responsiveness by 30%.
 - Optimized CSS architecture and eliminated render-blocking scripts, enhancing page load speed and cross-browser compatibility.
 
-### APSCHE – Google for Developers Virtual Internship
-**Generative AI Intern | August 2026**
-- Completed a 120-hour Google Cloud Generative AI internship covering Large Language Models and prompt engineering.
-- Built Generative AI solutions using Google Cloud Platform, applying Natural Language Processing concepts.
-- Gained hands-on experience in AI model deployment and cloud computing, organized by SmartBridge in collaboration with APSCHE.
-
 ---
 
 ## Projects Showcase
@@ -58,34 +52,6 @@
 - Automated document parsing and feedback generation using Python and Gemini API, reducing manual resume review effort.
 
 **Tags:** Python, Flask, Gemini API, NLP, AI, REST APIs
-
-### 3. HR Analytics Dashboard – Workforce Attrition Analysis
-**2025**
-- Analysed 1,470+ employee records using Python, Pandas, NumPy, and Matplotlib to identify workforce attrition trends and key HR performance metrics.
-- Built 5+ interactive Tableau dashboards visualizing attrition rates, departmental performance, and employee demographics.
-- Identified the top 3 employee attrition drivers through statistical analysis and data visualization, generating actionable insights from 1,470+ workforce records.
-
-**Tags:** Python, Pandas, NumPy, Tableau, Data Analytics, Data Visualization
-
----
-
-## Education
-
-**B.Tech – Computer Science and Engineering (Artificial Intelligence & Data Science)**  
-Vishnu Institute of Technology, Bhimavaram  
-2023 – 2027 | CGPA: 8.25/10
-
-**Intermediate – MPC (Mathematics, Physics, Chemistry)**  
-Bhashyam Junior College, Rajahmundry  
-2021 – 2023 | Percentage: 77.6%
-
----
-
-## Certifications
-
-- **Deloitte** – Technology Job Simulation (Forage) | August 2026
-- **Tata Consultancy Services** – Data Visualization Job Simulation (Forage) | September 2024
-- **CodeAlpha** – Frontend Development Internship | July 2025
 
 ---
 
