@@ -19,7 +19,7 @@
 
 **Databases & Tools:** MySQL, Git, GitHub, Firebase
 
-**Data Analytics:** Pandas, NumPy, Matplotlib, Tableau, Power BI, Exploratory Data Analysis (EDA), Data Visualization
+**Data Analytics:** Pandas, NumPy, Matplotlib, Tableau, Power BI, Data Visualization
 
 **AI & Core Skills:** Gemini API, Generative AI, Prompt Engineering, DSA, Problem Solving, Agile Development
 
@@ -33,33 +33,73 @@
 - Integrated REST APIs with Flask and MySQL for real-time data communication, improving responsiveness by 30%.
 - Optimized CSS architecture and eliminated render-blocking scripts, enhancing page load speed and cross-browser compatibility.
 
+### APSCHE – Google for Developers Virtual Internship
+**Generative AI Intern | August 2026**
+- Completed a 120-hour Google Cloud Generative AI internship covering Large Language Models and prompt engineering.
+- Built Generative AI solutions using Google Cloud Platform, applying Natural Language Processing concepts.
+- Gained hands-on experience in AI model deployment and cloud computing, organized by SmartBridge in collaboration with APSCHE.
+
 ---
 
 ## Projects Showcase
 
-### 1. NexConvert – Web Application
-**2025**
-- Developed a full-stack media downloader using Python Flask and yt-dlp, supporting MP4 and MP3 downloads from 4 streaming platforms.
-- Implemented server-side URL validation and asynchronous REST API processing using Flask, reducing invalid download requests by 80%.
-- Engineered a responsive frontend using HTML5, CSS3, and JavaScript, enabling real-time download status tracking across desktop and mobile devices.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>NexConvert – Web Application</b><br/>
+      <sub>Developed a full-stack media downloader using Python Flask and yt-dlp, supporting MP4 and MP3 downloads from 4 streaming platforms.</sub><br/>
+      🔗 <a href="YOUR_NEXCONVERT_REPO_URL">Repo</a>
+      <br/>
+      <sub>Tags: Python, Flask, JavaScript, REST APIs, yt-dlp</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>ResumeDost – AI Resume Analyzer</b><br/>
+      <sub>Built an AI-powered ATS resume analyzer using Python Flask and Gemini API, automating resume scoring, keyword extraction, and job-description matching.</sub><br/>
+      🔗 <a href="YOUR_RESUMEDOST_REPO_URL">Repo</a>
+      <br/>
+      <sub>Tags: Python, Flask, Gemini API, NLP, AI</sub>
+    </td>
+    <td align="center" width="33%">
+      <b>HR Analytics Dashboard</b><br/>
+      <sub>Analyzed 1,470+ employee records and built 5+ interactive Tableau dashboards to identify workforce attrition trends and key HR insights.</sub><br/>
+      🔗 <a href="YOUR_HR_ANALYTICS_REPO_URL">Repo</a>
+      <br/>
+      <sub>Tags: Python, Pandas, NumPy, Tableau, Statistics</sub>
+    </td>
+  </tr>
+</table>
 
-**Tags:** Python, Flask, JavaScript, REST APIs, yt-dlp
+---
 
-### 2. ResumeDost – AI Resume Analyzer
-**2025**
-- Built an AI-powered ATS resume analysis platform using Python Flask and Gemini API, automating resume scoring and keyword extraction for 25+ resumes.
-- Developed a job-description matching engine using NLP techniques and REST APIs, enabling skill-gap detection and personalized recommendations.
-- Automated document parsing and feedback generation using Python and Gemini API, reducing manual resume review effort.
+## Education
 
-**Tags:** Python, Flask, Gemini API, NLP, AI, REST APIs
+**B.Tech – Computer Science and Engineering (Artificial Intelligence & Data Science)**  
+Vishnu Institute of Technology, Bhimavaram  
+2023 – 2027 | CGPA: 8.25/10
+
+**Intermediate – MPC (Mathematics, Physics, Chemistry)**  
+Bhashyam Junior College, Rajahmundry  
+2021 – 2023 | Percentage: 77.6%
+
+---
+
+## Certifications
+
+- **Deloitte** – Technology Job Simulation (Forage) | August 2026
+- **Tata Consultancy Services** – Data Visualization Job Simulation (Forage) | September 2024
+- **CodeAlpha** – Frontend Development Internship | July 2025
 
 ---
 
 ## Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/)
+- [LinkedIn](YOUR_LINKEDIN_PROFILE_URL)
 - [GitHub](https://github.com/Vamsi4527-dev)
 - **Email:** vamsikrishnadasari1234@gmail.com
+
+<a href="YOUR_LINKEDIN_PROFILE_URL">
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+</a>
 
 ---
 
